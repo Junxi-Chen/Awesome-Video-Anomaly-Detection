@@ -56,6 +56,7 @@ Papers: \
 <a href='#SVTA'>SVTA</a> \
 <a href='#VAU-R1'>VAU-R1</a> \
 <a href='#VERA'>VERA</a> \
+<a href='#Anomize'>Anomize</a> \
 
 ## 🧪 New Setting Papers
 <!--
@@ -94,6 +95,10 @@ CVPR '25 [[paper](https://arxiv.org/pdf/2412.01095)][[code](https://github.com/v
 1. [Holmes-VAU] **Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity** <a id='Holmes-VAU'></a> \
 ![LLM](https://img.shields.io/badge/LLM-FFA500) ![benchmark](https://img.shields.io/badge/benchmark-548389) \
 CVPR '25 [[paper](https://arxiv.org/pdf/2412.06171)][[code & annotation](https://github.com/pipixin321/HolmesVAU)]
+
+1. [Anomize] **Anomize: Better Open Vocabulary Video Anomaly Detection** <a id='Anomize'></a>&nbsp;&nbsp;&nbsp;![New](https://img.shields.io/badge/New⭐-417FFA)\
+![CLIP-V](https://img.shields.io/badge/CLIP--V-6d4aff) ![CLIP-T](https://img.shields.io/badge/CLIP--T-C3B9FA) \
+CVPR '25 [[paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Anomize_Better_Open_Vocabulary_Video_Anomaly_Detection_CVPR_2025_paper.pdf)][[supp](https://openaccess.thecvf.com/content/CVPR2025/supplemental/Li_Anomize_Better_Open_CVPR_2025_supplemental.pdf)]
 
 1. [HAWK] **HAWK: Learning to Understand Open-World Video Anomalies** <a id='HAWK'></a> \
 ![LLM](https://img.shields.io/badge/LLM-FFA500) ![benchmark](https://img.shields.io/badge/benchmark-548389) \
